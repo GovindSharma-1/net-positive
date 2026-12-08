@@ -617,7 +617,7 @@ def page_shot_map(df: pd.DataFrame) -> None:
             f"{row.body_part} · {row.situation} · {row.distance_m:.0f} m from goal"
             for row in part.itertuples()
         ]
-        fig.add_trace(go.Scatter(
+        fig.add_trace(go.Scattergl(
             x=part["location_x"] * PITCH_LENGTH,
             y=part["location_y"] * PITCH_WIDTH,
             mode="markers",
