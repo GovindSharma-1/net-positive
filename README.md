@@ -1,5 +1,7 @@
 # Net Positive — Expected Goals (xG) for the Premier League
 
+**[▶ Live demo → net-positive.streamlit.app](https://net-positive.streamlit.app/)**
+
 A shot-level expected-goals model, plus an interactive dashboard that turns it into player
 evaluation.
 
@@ -66,7 +68,7 @@ source produced the numbers.
 ## Project structure
 
 ```
-ML-Project/
+net-positive/
 ├── app.py                  # Streamlit dashboard (main entry point)
 ├── data.py                 # step 1: fetch shots, clean, add geometry -> data/shots.csv
 ├── model.py                # step 2: tune, select, test, save metrics + models
@@ -92,8 +94,8 @@ ML-Project/
 ## Installation
 
 ```bash
-git clone https://github.com/GovindSharma-1/ML-Project.git
-cd ML-Project
+git clone https://github.com/GovindSharma-1/net-positive.git
+cd net-positive
 
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
@@ -147,7 +149,7 @@ Full numbers, per-season tables and the reasoning behind every choice are in
 1. Push this repository to GitHub (main branch).
 2. Go to <https://share.streamlit.io> and sign in with GitHub.
 3. **Create app** → *Deploy a public app from GitHub*.
-4. Repository `GovindSharma-1/ML-Project`, branch `main`, main file path **`app.py`**.
+4. Repository `GovindSharma-1/net-positive`, branch `main`, main file path **`app.py`**.
 5. In *Advanced settings*, choose **Python 3.12**.
 6. **Deploy**.
 
