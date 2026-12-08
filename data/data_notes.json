@@ -1,0 +1,36 @@
+{
+  "shots_downloaded": 29926,
+  "own_goals_removed": 125,
+  "penalties_removed": 282,
+  "shots_kept": 29519,
+  "seasons": [
+    "2023/24",
+    "2024/25",
+    "2025/26"
+  ],
+  "teams": 25,
+  "players": 758,
+  "overall_conversion": 0.103,
+  "missing_distance": 0,
+  "per_season": {
+    "2023/24": {
+      "shots": 10367,
+      "goals": 1100,
+      "xg_understat": 1224.9
+    },
+    "2024/25": {
+      "shots": 9761,
+      "goals": 1012,
+      "xg_understat": 1173.4
+    },
+    "2025/26": {
+      "shots": 9391,
+      "goals": 927,
+      "xg_understat": 1113.9
+    }
+  },
+  "provider": "Understat",
+  "acquisition": "archived Understat CSV files from xgtables.io",
+  "source_label": "archive (xgtables.io)",
+  "saved_to": "data\\shots.csv"
+}

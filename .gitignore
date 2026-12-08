@@ -1,0 +1,29 @@
+# ---------------------------------------------------------------- Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# ------------------------------------------------------------ Local noise
+*.log
+.streamlit.pid
+.freebuff/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --------------------------------------------------------------- Secrets
+# Never commit keys or tokens. This project needs none.
+.env
+.env.*
+*.pem
+*.key
+
+# NOTE: data/ and outputs/ are deliberately NOT ignored.
+# Streamlit Community Cloud can only run the Streamlit app, not data.py or
+# model.py, so the app's input files must be committed:
+#   data/shots.csv, data/data_notes.json, data/raw_understat/*.csv
+#   outputs/shots_scored.csv, outputs/metrics.json, outputs/calibration.png,
+#   outputs/*.joblib, outputs/test_predictions.csv
